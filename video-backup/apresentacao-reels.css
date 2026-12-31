@@ -195,12 +195,26 @@ body.format-reels .photo-carousel__track {
 body.format-reels .photo-carousel__slide {
   position: absolute;
   inset: 0;
-  background-size: cover;
-  background-position: center;
   opacity: 0;
-  transform: scale(1.12);
-  transition: opacity 1s ease, transform 0s linear 1s;
+  transform: scale(1.06);
+  transition: opacity 0.9s ease;
   z-index: 0;
+  background: #0a1628;
+}
+
+body.format-reels .photo-carousel__slide img {
+  display: block !important;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+}
+
+body.format-reels .photo-carousel--static .photo-carousel__slide,
+body.format-reels .photo-carousel--static .photo-carousel__slide.is-current {
+  opacity: 1;
+  transform: none;
+  animation: reels-kenburns 6s ease-out forwards;
 }
 
 body.format-reels .photo-carousel__slide.is-current {
@@ -255,6 +269,10 @@ body.format-reels .cta-keyword {
 
 body.format-reels #scene-cta .sub--lead {
   max-width: 26ch;
+}
+
+body.format-reels #scene-cta .scene-center {
+  gap: 0.75rem;
 }
 
 body.format-reels .storage-card {
