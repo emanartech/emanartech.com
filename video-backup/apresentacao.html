@@ -8,6 +8,14 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./apresentacao.css">
+  <script>
+    (function () {
+      var mobile = window.matchMedia("(max-width: 900px), (orientation: portrait)").matches;
+      if (mobile && !/apresentacao-reels/.test(location.pathname)) {
+        location.replace("./apresentacao-reels.html" + location.search + location.hash);
+      }
+    })();
+  </script>
 </head>
 <body>
   <p class="hint">16:9 · Grave a tela cheia · <code>?autoplay=1</code></p>
