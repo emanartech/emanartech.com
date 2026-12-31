@@ -11,7 +11,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./apresentacao.css">
-  <link rel="stylesheet" href="./apresentacao-reels.css?v=10">
+  <link rel="stylesheet" href="./apresentacao-reels.css?v=11">
 </head>
 <body class="format-reels">
   <p class="hint">No celular ocupa a tela toda · <code>?autoplay=1&amp;clean=1</code> — contagem 5, 4, 3… antes de iniciar</p>
@@ -35,12 +35,20 @@
             <div class="scene-visual scene-visual--carousel" aria-hidden="true">
               <div class="photo-carousel" data-carousel data-interval="2600">
                 <div class="photo-carousel__track">
-                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/familia.jpg')" data-caption="Momentos em família"></div>
-                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/viagem.jpg')" data-caption="Viagens inesquecíveis"></div>
-                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/amigos.jpg')" data-caption="Amigos e pessoas queridas"></div>
-                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/album.jpg')" data-caption="Recordações do dia a dia"></div>
+                  <div class="photo-carousel__slide is-current" data-caption="Momentos em família">
+                    <img src="assets/memories/familia.jpg" alt="" width="800" height="600" decoding="async">
+                  </div>
+                  <div class="photo-carousel__slide" data-caption="Viagens inesquecíveis">
+                    <img src="assets/memories/viagem.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
+                  </div>
+                  <div class="photo-carousel__slide" data-caption="Amigos e pessoas queridas">
+                    <img src="assets/memories/amigos.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
+                  </div>
+                  <div class="photo-carousel__slide" data-caption="Recordações do dia a dia">
+                    <img src="assets/memories/album.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
+                  </div>
                 </div>
-                <p class="photo-carousel__caption">Momentos em família</p>
+                <p class="photo-carousel__caption is-visible">Momentos em família</p>
               </div>
             </div>
           </div>
@@ -56,11 +64,12 @@
             <div class="scene-visual scene-visual--carousel" aria-hidden="true">
               <div class="photo-carousel" data-carousel data-interval="2600">
                 <div class="photo-carousel__track">
-                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/celebracao.jpg')"></div>
-                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/festa.jpg')"></div>
-                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/infantil.jpg')"></div>
-                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/familia.jpg')"></div>
+                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/celebracao.jpg')" data-caption="Celebrações importantes"></div>
+                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/festa.jpg')" data-caption="Festas e encontros"></div>
+                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/infantil.jpg')" data-caption="Crianças crescendo"></div>
+                  <div class="photo-carousel__slide" style="background-image:url('./assets/memories/familia.jpg')" data-caption="Quem você ama"></div>
                 </div>
+                <p class="photo-carousel__caption">Celebrações importantes</p>
               </div>
             </div>
           </div>
@@ -121,11 +130,10 @@
                 <img src="./assets/emanar-simbolo.svg" alt="">
                 <span>Emanar Tech</span>
               </div>
-              <p class="eyebrow-motion">Quer que eu te ajude?</p>
+              <p class="eyebrow-motion">No Instagram</p>
               <h2 class="title-lg title-lg--stack">Comente neste post</h2>
-              <p class="sub sub--lead">A palavra</p>
-              <p class="cta-keyword" aria-hidden="true">MEMÓRIAS</p>
-              <p class="sub sub--lead">Que eu entro em contato com você.</p>
+              <p class="cta-keyword" aria-hidden="true">“memórias”</p>
+              <p class="sub sub--lead">Que te mando um plano personalizado.</p>
             </div>
           </div>
         </section>

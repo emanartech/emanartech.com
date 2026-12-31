@@ -8,11 +8,16 @@
     timers = [];
   }
 
-  function setCaption(carousel, slideEl) {
+  function setCaption(carousel, slideEl, instant) {
     var cap = carousel.querySelector(".photo-carousel__caption");
     if (!cap || !slideEl) return;
     var text = slideEl.getAttribute("data-caption") || "";
-    if (cap.textContent === text) return;
+    if (cap.textContent === text && cap.classList.contains("is-visible")) return;
+    if (instant) {
+      cap.textContent = text;
+      cap.classList.add("is-visible");
+      return;
+    }
     cap.classList.remove("is-visible");
     setTimeout(function () {
       cap.textContent = text;
@@ -21,6 +26,8 @@
   }
 
   function bindCarousel(carousel) {
+    if (carousel.classList.contains("photo-carousel--static")) return null;
+
     var slides = carousel.querySelectorAll(".photo-carousel__slide");
     if (slides.length < 2) return null;
 
@@ -36,8 +43,10 @@
       setCaption(carousel, slides[idx]);
     }
 
-    slides[0].classList.add("is-current");
-    setCaption(carousel, slides[0]);
+    slides.forEach(function (s, i) {
+      s.classList.toggle("is-current", i === 0);
+    });
+    setCaption(carousel, slides[0], true);
 
     return setInterval(function () {
       go(idx + 1);

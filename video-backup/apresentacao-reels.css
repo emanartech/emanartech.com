@@ -178,7 +178,8 @@ body.format-reels .photo-carousel {
   position: relative;
   width: 100%;
   max-width: min(96vw, 400px);
-  height: clamp(210px, 34dvh, 300px);
+  height: clamp(220px, 36dvh, 320px);
+  min-height: 220px;
   margin: 0 auto;
   border-radius: 18px;
   overflow: hidden;
@@ -244,13 +245,12 @@ body.format-reels .photo-carousel__caption.is-visible {
 }
 
 body.format-reels .cta-keyword {
-  margin: 0.25rem 0 0.35rem;
-  font-size: clamp(36px, 11vw, 48px);
+  margin: 0.5rem 0 0.65rem;
+  font-size: clamp(34px, 10vw, 44px);
   font-weight: 800;
-  letter-spacing: 0.12em;
+  letter-spacing: 0.04em;
   color: var(--cyan);
-  text-transform: uppercase;
-  line-height: 1.1;
+  line-height: 1.15;
 }
 
 body.format-reels #scene-cta .sub--lead {
