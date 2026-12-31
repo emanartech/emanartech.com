@@ -5,13 +5,13 @@
   <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, viewport-fit=cover">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="mobile-web-app-capable" content="yes">
-  <meta name="theme-color" content="#061528">
+  <meta name="theme-color" content="#141210">
   <title>Reels — Backup de vídeos | Emanar Tech</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./apresentacao.css">
-  <link rel="stylesheet" href="./apresentacao-reels.css?v=12">
+  <link rel="stylesheet" href="./apresentacao-reels.css?v=13">
 </head>
 <body class="format-reels">
   <p class="hint">No celular ocupa a tela toda · <code>?autoplay=1&amp;clean=1</code> — contagem 5, 4, 3… antes de iniciar</p>
@@ -19,140 +19,111 @@
   <div class="viewer">
     <div class="stage-wrap" id="stage-wrap">
       <div class="stage" aria-live="polite">
-        <div class="particles" id="particles" aria-hidden="true"></div>
-        <div class="grain" aria-hidden="true"></div>
-        <div class="vignette" aria-hidden="true"></div>
+        <section class="scene scene-problem" id="scene-problem">
+          <div class="scene-center">
+            <p class="kicker">Google grátis</p>
+            <h2 class="title">15 GB já cheios</h2>
+            <p class="title title--sub">Não salva mais na nuvem</p>
+            <p class="lead">No iCloud é a mesma história: sem espaço.</p>
+            <div class="meter" aria-hidden="true">
+              <div class="meter__top">
+                <span class="meter__gb">15 GB</span>
+                <span class="meter__state">Cheio</span>
+              </div>
+              <div class="meter__bar"><span class="meter__fill"></span></div>
+              <p class="meter__note">Não dá pra salvar vídeo novo na nuvem</p>
+            </div>
+          </div>
+        </section>
 
         <section class="scene" id="scene-intro">
-          <div class="scene-center">
-            <div class="read-panel scene-copy">
-              <p class="eyebrow-motion">Por que importa</p>
-              <h1 class="title-xl title-xl--short">
-                <span class="line-reveal"><span>Suas recordações</span></span>
-                <span class="line-reveal"><span>merecem ficar guardadas</span></span>
-              </h1>
+          <div class="scene-center scene-center--photo">
+            <div class="copy">
+              <p class="kicker">Por que importa</p>
+              <h1 class="title">Suas recordações merecem ficar guardadas</h1>
             </div>
-            <div class="scene-visual scene-visual--carousel" aria-hidden="true">
-              <div class="photo-carousel" data-carousel data-interval="2600">
-                <div class="photo-carousel__track">
-                  <div class="photo-carousel__slide is-current" data-caption="Momentos em família">
-                    <img src="assets/memories/familia.jpg" alt="" width="800" height="600" decoding="async">
-                  </div>
-                  <div class="photo-carousel__slide" data-caption="Viagens inesquecíveis">
-                    <img src="assets/memories/viagem.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
-                  </div>
-                  <div class="photo-carousel__slide" data-caption="Amigos e pessoas queridas">
-                    <img src="assets/memories/amigos.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
-                  </div>
-                  <div class="photo-carousel__slide" data-caption="Recordações do dia a dia">
-                    <img src="assets/memories/album.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
-                  </div>
+            <div class="photo-carousel" data-carousel data-interval="2800" aria-hidden="true">
+              <div class="photo-carousel__track">
+                <div class="photo-carousel__slide is-current" data-caption="Momentos em família">
+                  <img src="assets/memories/familia.jpg" alt="" width="800" height="600" decoding="async" style="object-position:center 72%">
                 </div>
-                <p class="photo-carousel__caption is-visible">Momentos em família</p>
+                <div class="photo-carousel__slide" data-caption="Viagens inesquecíveis">
+                  <img src="assets/memories/viagem.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
+                </div>
+                <div class="photo-carousel__slide" data-caption="Amigos e pessoas queridas">
+                  <img src="assets/memories/amigos.jpg" alt="" width="800" height="600" decoding="async" loading="lazy" style="object-position:center 30%">
+                </div>
+                <div class="photo-carousel__slide" data-caption="Recordações do dia a dia">
+                  <img src="assets/memories/album.jpg" alt="" width="800" height="600" decoding="async" loading="lazy" style="object-position:center 28%">
+                </div>
               </div>
+              <p class="photo-carousel__caption is-visible">Momentos em família</p>
             </div>
           </div>
         </section>
 
         <section class="scene scene-memories" id="scene-memories">
-          <div class="scene-center">
-            <div class="read-panel scene-copy">
-              <p class="eyebrow-motion">O que importa</p>
-              <h2 class="title-lg title-lg--stack">Família, amigos, viagens</h2>
-              <p class="sub sub--lead">Tudo em vídeo que <strong>você não quer perder</strong>.</p>
+          <div class="scene-center scene-center--photo">
+            <div class="copy">
+              <p class="kicker">O que importa</p>
+              <h2 class="title">Família, amigos, viagens</h2>
+              <p class="lead">Tudo em vídeo que você não quer perder.</p>
             </div>
-            <div class="scene-visual scene-visual--carousel" aria-hidden="true">
-              <div class="photo-carousel" data-carousel data-interval="2600">
-                <div class="photo-carousel__track">
-                  <div class="photo-carousel__slide is-current" data-caption="Celebrações importantes">
-                    <img src="assets/memories/celebracao.jpg" alt="" width="800" height="600" decoding="async">
-                  </div>
-                  <div class="photo-carousel__slide" data-caption="Festas e encontros">
-                    <img src="assets/memories/festa.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
-                  </div>
-                  <div class="photo-carousel__slide" data-caption="Crianças crescendo">
-                    <img src="assets/memories/infantil.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
-                  </div>
-                  <div class="photo-carousel__slide" data-caption="Quem você ama">
-                    <img src="assets/memories/familia.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
-                  </div>
+            <div class="photo-carousel" data-carousel data-interval="2800" aria-hidden="true">
+              <div class="photo-carousel__track">
+                <div class="photo-carousel__slide is-current" data-caption="Celebrações importantes">
+                  <img src="assets/memories/celebracao.jpg" alt="" width="800" height="600" decoding="async" style="object-position:center 35%">
                 </div>
-                <p class="photo-carousel__caption is-visible">Celebrações importantes</p>
+                <div class="photo-carousel__slide" data-caption="Festas e encontros">
+                  <img src="assets/memories/festa.jpg" alt="" width="800" height="600" decoding="async" loading="lazy">
+                </div>
+                <div class="photo-carousel__slide" data-caption="Crianças crescendo">
+                  <img src="assets/memories/infantil.jpg" alt="" width="800" height="600" decoding="async" loading="lazy" style="object-position:center 30%">
+                </div>
+                <div class="photo-carousel__slide" data-caption="Quem você ama">
+                  <img src="assets/memories/familia.jpg" alt="" width="800" height="600" decoding="async" loading="lazy" style="object-position:center 72%">
+                </div>
               </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="scene scene-problem" id="scene-problem">
-          <div class="scene-center">
-            <div class="read-panel scene-copy">
-              <p class="eyebrow-motion">Google grátis</p>
-              <h2 class="title-lg title-lg--stack">15 GB já cheios</h2>
-              <p class="title-lg title-lg--line2">Não salva mais na nuvem</p>
-              <p class="sub sub--lead">No iCloud é a mesma história: <strong>sem espaço</strong>.</p>
-            </div>
-            <div class="scene-visual scene-visual--card" aria-hidden="true">
-              <div class="storage-card read-panel read-panel--card">
-                <p class="storage-hero"><span class="storage-hero__gb">15 GB</span></p>
-                <p class="storage-hero storage-hero--full">Armazenamento cheio</p>
-                <p class="storage-alert">Não dá pra salvar vídeo novo na nuvem</p>
-                <div class="storage-bar storage-bar--card"><div class="storage-fill"></div></div>
-              </div>
-            </div>
-          </div>
-        </section>
-
-        <section class="scene" id="scene-solution">
-          <div class="scene-center">
-            <div class="read-panel scene-copy">
-              <p class="eyebrow-motion">Como eu resolvo</p>
-              <h2 class="title-lg title-lg--stack">Reorganizo seu backup</h2>
-              <p class="sub sub--lead">Em outro lugar seguro, do seu jeito.</p>
-            </div>
-            <div class="scene-visual scene-visual--wide">
-              <ul class="solution-list">
-                <li class="solution-list__item"><span class="solution-list__icon">☁️</span> Outro lugar (nuvem ou pen drive)</li>
-                <li class="solution-list__item"><span class="solution-list__icon">✨</span> Arquivos menores na conta cheia</li>
-                <li class="solution-list__item"><span class="solution-list__icon">📁</span> Pastas com nomes claros</li>
-                <li class="solution-list__item"><span class="solution-list__icon">💾</span> Plano feito pra você</li>
-              </ul>
+              <p class="photo-carousel__caption is-visible">Celebrações importantes</p>
             </div>
           </div>
         </section>
 
         <section class="scene" id="scene-help">
           <div class="scene-center">
-            <div class="read-panel scene-copy read-panel--solo">
-              <p class="eyebrow-motion">Sem estresse</p>
-              <h2 class="title-lg title-lg--stack">Sem paciência</h2>
-              <p class="title-lg title-lg--line2">pra mexer nisso?</p>
-              <p class="sub sub--lead"><strong>Eu resolvo pra você.</strong> Chama, a gente combina, eu faço o backup.</p>
-            </div>
+            <p class="kicker">Sem estresse</p>
+            <h2 class="title">Sem paciência pra mexer nisso?</h2>
+            <p class="lead">Eu resolvo pra você. A gente combina e eu faço o backup.</p>
+          </div>
+        </section>
+
+        <section class="scene" id="scene-solution">
+          <div class="scene-center">
+            <p class="kicker">Como eu resolvo</p>
+            <h2 class="title">Reorganizo seu backup</h2>
+            <p class="lead">Em outro lugar seguro, do seu jeito.</p>
+            <ol class="steps">
+              <li><span>1</span> Outro lugar: nuvem ou pen drive</li>
+              <li><span>2</span> Arquivos menores na conta cheia</li>
+              <li><span>3</span> Pastas com nomes claros</li>
+              <li><span>4</span> Um plano feito pra você</li>
+            </ol>
           </div>
         </section>
 
         <section class="scene" id="scene-cta">
-          <div class="scene-center">
-            <div class="read-panel scene-copy">
-              <div class="brand-lockup">
-                <img src="assets/emanar-simbolo.svg" alt="">
-                <span>Emanar Tech</span>
-              </div>
-              <p class="eyebrow-motion">No Instagram</p>
-              <h2 class="title-lg title-lg--stack">Comente neste post</h2>
-              <p class="cta-keyword" aria-hidden="true">“memórias”</p>
-              <p class="sub sub--lead">Que te mando um plano personalizado.</p>
+          <div class="scene-center scene-center--cta">
+            <div class="brand-lockup">
+              <img src="assets/emanar-simbolo.svg" alt="">
+              <span>Emanar Tech</span>
             </div>
-            <div class="scene-visual scene-visual--carousel" aria-hidden="true">
-              <div class="photo-carousel photo-carousel--static">
-                <div class="photo-carousel__track">
-                  <div class="photo-carousel__slide is-current" data-caption="Plano feito pra você">
-                    <img src="assets/memories/album.jpg" alt="" width="800" height="600" decoding="async">
-                  </div>
-                </div>
-                <p class="photo-carousel__caption is-visible">Plano feito pra você</p>
-              </div>
-            </div>
+            <p class="kicker">No Instagram</p>
+            <h2 class="title">Comente neste post</h2>
+            <p class="keyword">memórias</p>
+            <p class="lead">Que te mando um plano personalizado.</p>
+            <figure class="cta-photo" aria-hidden="true">
+              <img src="assets/memories/familia.jpg" alt="" width="800" height="600" decoding="async" style="object-position:center 70%">
+            </figure>
           </div>
         </section>
 

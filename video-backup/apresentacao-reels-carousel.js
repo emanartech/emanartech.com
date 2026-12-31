@@ -22,19 +22,15 @@
     setTimeout(function () {
       cap.textContent = text;
       cap.classList.add("is-visible");
-    }, 180);
+    }, 160);
   }
 
   function bindCarousel(carousel) {
-    if (carousel.classList.contains("photo-carousel--static")) return null;
-
     var slides = carousel.querySelectorAll(".photo-carousel__slide");
     if (slides.length < 2) return null;
 
     var idx = 0;
     var ms = parseInt(carousel.getAttribute("data-interval") || "2800", 10);
-    var cap = carousel.querySelector(".photo-carousel__caption");
-    if (cap) cap.classList.add("is-visible");
 
     function go(next) {
       slides[idx].classList.remove("is-current");
