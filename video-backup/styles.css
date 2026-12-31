@@ -89,10 +89,18 @@ h3 {
 }
 
 .lead {
-  margin: 0;
+  margin: 0 0 1rem;
   font-size: 1.05rem;
   color: var(--muted);
   max-width: 38rem;
+}
+
+.lead:last-of-type {
+  margin-bottom: 0;
+}
+
+.hero .lead:last-of-type {
+  margin-bottom: 0;
 }
 
 .section {
