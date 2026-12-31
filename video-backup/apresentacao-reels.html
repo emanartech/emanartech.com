@@ -11,9 +11,9 @@
     /* Crítico: fotos nunca podem virar tela cheia se o CSS externo falhar */
     body.format-reels .photo-chips { display: flex; flex-wrap: nowrap; justify-content: center; gap: 8px; width: 100%; }
     body.format-reels .photo-chip {
-      flex: 0 0 84px;
-      width: 84px;
-      height: 84px;
+      flex: 0 0 96px;
+      width: 96px;
+      height: 96px;
       border-radius: 10px;
       background: center / cover no-repeat;
       border: 2px solid rgba(255,255,255,0.2);
@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./apresentacao.css">
-  <link rel="stylesheet" href="./apresentacao-reels.css?v=4">
+  <link rel="stylesheet" href="./apresentacao-reels.css?v=5">
 </head>
 <body class="format-reels">
   <p class="hint">No celular ocupa a tela toda · <code>?autoplay=1&amp;clean=1</code> para gravar</p>
@@ -86,20 +86,16 @@
               <p class="title-lg title-lg--line2">bateu no limite</p>
               <p class="sub sub--tight">Anos de vídeo e a mensagem <strong>sem espaço</strong>. Pagar mais ou parar de guardar.</p>
             </div>
-            <div class="scene-visual scene-visual--phone">
-              <div class="phone-visual phone-visual--reels" aria-hidden="true">
-                <div class="phone-frame">
-                  <div class="phone-screen">
-                    <div class="thumb-row thumb-row--compact">
-                      <span class="thumb thumb--photo" style="--bg:url('./assets/memories/familia.jpg')"></span>
-                      <span class="thumb thumb--photo" style="--bg:url('./assets/memories/viagem.jpg')"></span>
-                      <span class="thumb thumb--photo" style="--bg:url('./assets/memories/festa.jpg')"></span>
-                    </div>
-                    <p class="phone-alert">Google Drive cheio</p>
-                    <p class="phone-alert phone-alert--2">iCloud cheio</p>
-                    <div class="storage-bar"><div class="storage-fill"></div></div>
-                  </div>
+            <div class="scene-visual scene-visual--card" aria-hidden="true">
+              <div class="storage-card">
+                <div class="photo-chips photo-chips--card">
+                  <span class="photo-chip" style="background-image:url('./assets/memories/familia.jpg')"></span>
+                  <span class="photo-chip" style="background-image:url('./assets/memories/viagem.jpg')"></span>
+                  <span class="photo-chip" style="background-image:url('./assets/memories/festa.jpg')"></span>
                 </div>
+                <p class="storage-alert storage-alert--google">Google Drive cheio</p>
+                <p class="storage-alert storage-alert--icloud">iCloud cheio</p>
+                <div class="storage-bar storage-bar--card"><div class="storage-fill"></div></div>
               </div>
             </div>
           </div>
