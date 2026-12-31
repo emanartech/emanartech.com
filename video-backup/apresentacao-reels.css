@@ -43,8 +43,16 @@ body.format-reels .stage {
   height: 100%;
 }
 
+body.format-reels #scene-problem .scene-copy .sub--tight {
+  max-width: 34ch;
+}
+
+body.format-reels #scene-problem .scene-center {
+  gap: 0.5rem;
+}
+
 body.format-reels .scene {
-  padding: max(10%, env(safe-area-inset-top, 0px) + 32px) 8% max(10%, env(safe-area-inset-bottom, 0px) + 44px);
+  padding: max(9%, env(safe-area-inset-top, 0px) + 28px) 7% max(9%, env(safe-area-inset-bottom, 0px) + 40px);
   justify-content: center;
   align-items: center;
   text-align: center;
@@ -119,8 +127,19 @@ body.format-reels .scene-visual {
   justify-content: center;
   align-items: center;
   width: 100%;
-  max-height: 72px;
   overflow: hidden;
+}
+
+body.format-reels .scene-visual--photos {
+  max-height: 120px;
+  margin-top: 0.35rem;
+}
+
+body.format-reels .scene-visual--phone {
+  max-height: none;
+  overflow: visible;
+  margin-top: 0.5rem;
+  flex: 0 0 auto;
 }
 
 body.format-reels .scene-visual--wide {
@@ -138,10 +157,10 @@ body.format-reels .photo-chips {
 }
 
 body.format-reels .photo-chip {
-  flex: 0 0 clamp(52px, 14vw, 64px);
-  width: clamp(52px, 14vw, 64px);
-  height: clamp(52px, 14vw, 64px);
-  border-radius: 10px;
+  flex: 0 0 clamp(76px, 22vw, 92px);
+  width: clamp(76px, 22vw, 92px);
+  height: clamp(76px, 22vw, 92px);
+  border-radius: 12px;
   background-size: cover;
   background-position: center;
   border: 2px solid rgba(255, 255, 255, 0.22);
@@ -180,45 +199,57 @@ body.format-reels .sub--tight {
   margin-top: 0.1em;
 }
 
-body.format-reels .phone-visual--compact {
-  width: min(48%, 155px);
+body.format-reels .phone-visual--reels {
+  width: min(82vw, 270px);
+  max-width: 100%;
   margin: 0 auto;
 }
 
-body.format-reels .phone-visual--compact .phone-frame {
-  padding: 8px 7px 10px;
+body.format-reels .phone-visual--reels .phone-frame {
+  padding: 10px 9px 12px;
+  border-radius: 22px;
 }
 
-body.format-reels .phone-screen {
-  min-height: 108px;
-  padding: 8px 7px;
-  gap: 6px;
+body.format-reels #scene-problem .phone-screen {
+  min-height: 158px;
+  padding: 12px 10px 14px;
+  gap: 8px;
+  border-radius: 14px;
 }
 
 body.format-reels .thumb-row--compact {
   justify-content: center;
+  flex-wrap: nowrap;
+  gap: 8px;
 }
 
 body.format-reels .thumb-row--compact .thumb {
-  width: 30%;
-  flex: 0 0 30%;
-  min-height: 28px;
+  width: 28%;
+  flex: 1 1 28%;
+  aspect-ratio: 1;
+  min-height: 44px;
+  border-radius: 8px;
 }
 
 body.format-reels .thumb--photo {
-  background: var(--bg) center / cover no-repeat;
+  background-image: var(--bg);
+  background-position: center;
+  background-size: cover;
+  background-repeat: no-repeat;
   animation: none;
   opacity: 1;
 }
 
-body.format-reels .phone-alert {
-  font-size: 8px;
-  line-height: 1.25;
+body.format-reels #scene-problem .phone-alert {
+  font-size: clamp(11px, 3.4vw, 13px);
+  line-height: 1.3;
+  text-align: center;
 }
 
-body.format-reels .storage-bar {
-  height: 7px;
-  margin-top: 4px;
+body.format-reels #scene-problem .storage-bar {
+  height: 10px;
+  margin-top: 6px;
+  width: 100%;
 }
 
 body.format-reels .pillars {

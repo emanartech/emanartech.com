@@ -11,9 +11,9 @@
     /* Crítico: fotos nunca podem virar tela cheia se o CSS externo falhar */
     body.format-reels .photo-chips { display: flex; flex-wrap: nowrap; justify-content: center; gap: 8px; width: 100%; }
     body.format-reels .photo-chip {
-      flex: 0 0 58px;
-      width: 58px;
-      height: 58px;
+      flex: 0 0 84px;
+      width: 84px;
+      height: 84px;
       border-radius: 10px;
       background: center / cover no-repeat;
       border: 2px solid rgba(255,255,255,0.2);
@@ -24,7 +24,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Poppins:wght@600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="./apresentacao.css">
-  <link rel="stylesheet" href="./apresentacao-reels.css?v=3">
+  <link rel="stylesheet" href="./apresentacao-reels.css?v=4">
 </head>
 <body class="format-reels">
   <p class="hint">No celular ocupa a tela toda · <code>?autoplay=1&amp;clean=1</code> para gravar</p>
@@ -50,7 +50,7 @@
                 <span class="line-reveal"><span>guardadas</span></span>
               </h1>
             </div>
-            <div class="scene-visual" aria-hidden="true">
+            <div class="scene-visual scene-visual--photos" aria-hidden="true">
               <div class="photo-chips">
                 <span class="photo-chip" style="background-image:url('./assets/memories/familia.jpg')"></span>
                 <span class="photo-chip" style="background-image:url('./assets/memories/viagem.jpg')"></span>
@@ -68,7 +68,7 @@
               <p class="title-lg title-lg--line2">Momentos únicos em vídeo</p>
               <p class="sub sub--tight">Tudo que <strong>você não quer perder</strong>.</p>
             </div>
-            <div class="scene-visual" aria-hidden="true">
+            <div class="scene-visual scene-visual--photos" aria-hidden="true">
               <div class="photo-chips">
                 <span class="photo-chip" style="background-image:url('./assets/memories/celebracao.jpg')"></span>
                 <span class="photo-chip" style="background-image:url('./assets/memories/festa.jpg')"></span>
@@ -86,8 +86,8 @@
               <p class="title-lg title-lg--line2">bateu no limite</p>
               <p class="sub sub--tight">Anos de vídeo e a mensagem <strong>sem espaço</strong>. Pagar mais ou parar de guardar.</p>
             </div>
-            <div class="scene-visual">
-              <div class="phone-visual phone-visual--compact" aria-hidden="true">
+            <div class="scene-visual scene-visual--phone">
+              <div class="phone-visual phone-visual--reels" aria-hidden="true">
                 <div class="phone-frame">
                   <div class="phone-screen">
                     <div class="thumb-row thumb-row--compact">
