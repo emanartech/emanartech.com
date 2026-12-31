@@ -373,6 +373,57 @@ body.format-reels .hint {
   display: none;
 }
 
+body.format-reels .countdown-overlay {
+  position: fixed;
+  inset: 0;
+  z-index: 500;
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 0.35rem;
+  background: rgba(4, 12, 24, 0.82);
+  backdrop-filter: blur(6px);
+}
+
+body.format-reels .countdown-overlay[hidden] {
+  display: none !important;
+}
+
+body.format-reels .countdown-overlay__label {
+  font-size: clamp(18px, 5.2vw, 22px);
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--cyan);
+  margin: 0;
+}
+
+body.format-reels .countdown-overlay__num {
+  font-size: clamp(96px, 28vw, 140px);
+  font-weight: 700;
+  line-height: 1;
+  color: var(--white);
+  text-shadow: 0 8px 40px rgba(0, 229, 219, 0.35);
+}
+
+body.format-reels .countdown-overlay__num.is-pop {
+  animation: countdown-pop 0.55s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+@keyframes countdown-pop {
+  0% {
+    opacity: 0;
+    transform: scale(0.65);
+  }
+  70% {
+    opacity: 1;
+    transform: scale(1.06);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
 body.format-reels .controls {
   bottom: max(14px, env(safe-area-inset-bottom, 0px) + 8px);
   z-index: 200;

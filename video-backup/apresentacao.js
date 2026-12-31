@@ -151,7 +151,42 @@
     document.body.classList.add("is-clean");
   }
 
+  function runCountdown(seconds, done) {
+    var overlay = document.getElementById("countdown");
+    var numEl = document.getElementById("countdown-num");
+    if (!overlay || !numEl) {
+      done();
+      return;
+    }
+  if (window.ReelsCarousel) window.ReelsCarousel.clear();
+
+    var n = seconds;
+    overlay.hidden = false;
+    numEl.textContent = String(n);
+    numEl.classList.remove("is-pop");
+    void numEl.offsetWidth;
+    numEl.classList.add("is-pop");
+
+    var timer = setInterval(function () {
+      n -= 1;
+      if (n <= 0) {
+        clearInterval(timer);
+        overlay.hidden = true;
+        done();
+        return;
+      }
+      numEl.textContent = String(n);
+      numEl.classList.remove("is-pop");
+      void numEl.offsetWidth;
+      numEl.classList.add("is-pop");
+    }, 1000);
+  }
+
   if (params.get("autoplay") === "1") {
-    setTimeout(restart, 600);
+    var from = parseInt(params.get("countdown") || "5", 10);
+    if (isNaN(from) || from < 1) from = 5;
+    runCountdown(from, function () {
+      restart();
+    });
   }
 })();
