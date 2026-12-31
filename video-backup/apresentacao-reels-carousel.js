@@ -4,7 +4,9 @@
   var timers = [];
 
   function clearCarousels() {
-    timers.forEach(clearInterval);
+    timers.forEach(function (id) {
+      clearTimeout(id);
+    });
     timers = [];
   }
 
@@ -19,42 +21,56 @@
       return;
     }
     cap.classList.remove("is-visible");
-    setTimeout(function () {
-      cap.textContent = text;
-      cap.classList.add("is-visible");
-    }, 160);
+    timers.push(
+      setTimeout(function () {
+        cap.textContent = text;
+        cap.classList.add("is-visible");
+      }, 160)
+    );
   }
 
-  function bindCarousel(carousel) {
+  function bindCarousel(carousel, sceneDuration) {
     var slides = carousel.querySelectorAll(".photo-carousel__slide");
-    if (slides.length < 2) return null;
+    if (slides.length < 2) return;
 
     var idx = 0;
-    var ms = parseInt(carousel.getAttribute("data-interval") || "2800", 10);
+    var fallback = parseInt(carousel.getAttribute("data-interval") || "2800", 10);
+    var ms = sceneDuration
+      ? Math.max(2200, Math.floor(sceneDuration / slides.length))
+      : fallback;
+    var startedAt = Date.now();
 
-    function go(next) {
+    function show(next) {
       slides[idx].classList.remove("is-current");
-      idx = (next + slides.length) % slides.length;
+      idx = next;
       slides[idx].classList.add("is-current");
       setCaption(carousel, slides[idx]);
+    }
+
+    function scheduleNext() {
+      if (idx >= slides.length - 1) return;
+      var due = startedAt + (idx + 1) * ms;
+      var wait = Math.max(0, due - Date.now());
+      timers.push(
+        setTimeout(function () {
+          show(idx + 1);
+          scheduleNext();
+        }, wait)
+      );
     }
 
     slides.forEach(function (s, i) {
       s.classList.toggle("is-current", i === 0);
     });
     setCaption(carousel, slides[0], true);
-
-    return setInterval(function () {
-      go(idx + 1);
-    }, ms);
+    scheduleNext();
   }
 
-  function startForScene(sceneEl) {
+  function startForScene(sceneEl, sceneDuration) {
     clearCarousels();
     if (!sceneEl) return;
     sceneEl.querySelectorAll("[data-carousel]").forEach(function (el) {
-      var id = bindCarousel(el);
-      if (id) timers.push(id);
+      bindCarousel(el, sceneDuration);
     });
   }
 
