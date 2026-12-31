@@ -331,8 +331,8 @@ body {
   animation: alert-pop 0.5s 1.8s forwards;
 }
 
-.phone-alert--2 {
-  animation-delay: 2.2s !important;
+.scene-problem.is-active .phone-alert--2 {
+  animation: alert-pop 0.5s 2.2s forwards;
   color: #ffb86c;
 }
 
