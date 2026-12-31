@@ -5,7 +5,7 @@
     { id: "scene-intro", duration: 6500 },
     { id: "scene-memories", duration: 6500 },
     { id: "scene-help", duration: 6000 },
-    { id: "scene-solution", duration: 7500 },
+    { id: "scene-solution", duration: 8500 },
     { id: "scene-cta", duration: 8000 },
   ];
 
@@ -56,6 +56,9 @@
       }
     });
     sceneStarted = performance.now();
+    if (window.ReelsCarousel) {
+      window.ReelsCarousel.startForScene(getSceneEl(i));
+    }
   }
 
   function tick(now) {
@@ -139,6 +142,9 @@
 
   particles();
   showScene(0);
+  if (window.ReelsCarousel) {
+    window.ReelsCarousel.startForScene(getSceneEl(0));
+  }
 
   var params = new URLSearchParams(location.search);
   if (params.get("clean") === "1") {
