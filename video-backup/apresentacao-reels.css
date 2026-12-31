@@ -1,4 +1,4 @@
-/* Reels 9:16 — texto primeiro; imagens pequenas embaixo */
+/* Reels 9:16 — sem scroll; texto legível; fotos só em chips fixos */
 
 html.format-reels-root,
 body.format-reels {
@@ -6,6 +6,15 @@ body.format-reels {
   height: 100%;
   min-height: 100dvh;
   background: #061528;
+  overflow: hidden;
+  touch-action: none;
+  overscroll-behavior: none;
+}
+
+body.format-reels .viewer,
+body.format-reels .stage-wrap,
+body.format-reels .stage {
+  overflow: hidden;
 }
 
 body.format-reels .viewer {
@@ -35,40 +44,73 @@ body.format-reels .stage {
 }
 
 body.format-reels .scene {
-  padding: max(8%, env(safe-area-inset-top, 0px) + 28px) 7% max(8%, env(safe-area-inset-bottom, 0px) + 40px);
+  padding: max(10%, env(safe-area-inset-top, 0px) + 32px) 8% max(10%, env(safe-area-inset-bottom, 0px) + 44px);
   justify-content: center;
   align-items: center;
   text-align: center;
+  overflow: hidden;
+  transform: none !important;
+}
+
+body.format-reels .scene.is-active,
+body.format-reels .scene.is-exit {
+  transform: none !important;
 }
 
 body.format-reels .scene-center {
   width: 100%;
-  max-width: min(94vw, 400px);
+  max-width: 100%;
   margin: 0 auto;
   display: flex;
   flex-direction: column;
-  align-items: stretch;
+  align-items: center;
   justify-content: center;
-  gap: 0.75rem;
-  max-height: 88dvh;
+  gap: 0.65rem;
+  max-height: 82dvh;
+  overflow: hidden;
+}
+
+body.format-reels .scene-center--tight {
+  gap: 0.45rem;
 }
 
 body.format-reels .scene-copy {
   position: relative;
   z-index: 5;
+  width: 100%;
   display: flex;
   flex-direction: column;
   align-items: center;
-  gap: 0.45rem;
-  padding: 0.15rem 0;
-  flex: 0 0 auto;
+  gap: 0.35rem;
+  flex: 0 1 auto;
+  min-height: 0;
 }
 
 body.format-reels .title-xl,
 body.format-reels .title-lg,
 body.format-reels .sub,
 body.format-reels .eyebrow-motion {
-  text-shadow: 0 2px 20px rgba(0, 0, 0, 0.85);
+  text-shadow: 0 2px 18px rgba(0, 0, 0, 0.9);
+  max-width: 100%;
+  padding: 0 2px;
+}
+
+body.format-reels .title-lg {
+  max-width: none;
+}
+
+body.format-reels .title-lg--stack {
+  font-size: clamp(20px, 6vw, 27px);
+  line-height: 1.12;
+  margin-bottom: 0;
+}
+
+body.format-reels .title-lg--line2 {
+  font-size: clamp(18px, 5.2vw, 24px);
+  line-height: 1.15;
+  margin-top: 0;
+  font-weight: 600;
+  color: rgba(248, 251, 255, 0.92);
 }
 
 body.format-reels .scene-visual {
@@ -77,75 +119,80 @@ body.format-reels .scene-visual {
   justify-content: center;
   align-items: center;
   width: 100%;
-  max-height: 22dvh;
+  max-height: 72px;
   overflow: hidden;
 }
 
 body.format-reels .scene-visual--wide {
   max-height: none;
+  max-width: 100%;
 }
 
-body.format-reels .photo-row {
+body.format-reels .photo-chips {
   display: flex;
-  gap: 10px;
+  flex-wrap: nowrap;
   justify-content: center;
+  align-items: center;
+  gap: clamp(6px, 2vw, 10px);
   width: 100%;
 }
 
-body.format-reels .photo-row img {
-  width: clamp(56px, 16vw, 72px);
-  height: clamp(56px, 16vw, 72px);
-  object-fit: cover;
-  border-radius: 12px;
+body.format-reels .photo-chip {
+  flex: 0 0 clamp(52px, 14vw, 64px);
+  width: clamp(52px, 14vw, 64px);
+  height: clamp(52px, 14vw, 64px);
+  border-radius: 10px;
+  background-size: cover;
+  background-position: center;
   border: 2px solid rgba(255, 255, 255, 0.22);
-  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
-  opacity: 0.92;
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+  opacity: 0.9;
 }
 
 body.format-reels .brand-lockup {
   justify-content: center;
-  margin-bottom: 0.35rem;
+  margin-bottom: 0.25rem;
 }
 
 body.format-reels .brand-lockup img {
-  width: clamp(40px, 11vw, 48px);
+  width: clamp(38px, 10vw, 46px);
 }
 
 body.format-reels .eyebrow-motion {
-  font-size: clamp(10px, 2.8vw, 12px);
-  margin-bottom: 0.35em;
-  letter-spacing: 0.22em;
+  font-size: clamp(9px, 2.6vw, 11px);
+  margin-bottom: 0.25em;
+  letter-spacing: 0.18em;
 }
 
 body.format-reels .title-xl {
-  font-size: clamp(26px, 7.6vw, 36px);
-  line-height: 1.1;
-}
-
-body.format-reels .title-lg {
-  font-size: clamp(21px, 6.2vw, 28px);
-  line-height: 1.15;
+  font-size: clamp(24px, 7vw, 34px);
+  line-height: 1.08;
 }
 
 body.format-reels .sub {
-  font-size: clamp(14px, 4vw, 16px);
-  line-height: 1.4;
-  margin-top: 0.35em;
-  max-width: 32ch;
+  font-size: clamp(13px, 3.8vw, 15px);
+  line-height: 1.38;
+  margin-top: 0.25em;
+  max-width: 30ch;
 }
 
 body.format-reels .sub--tight {
-  margin-top: 0.15em;
+  margin-top: 0.1em;
 }
 
 body.format-reels .phone-visual--compact {
-  width: min(52%, 170px);
+  width: min(48%, 155px);
   margin: 0 auto;
 }
 
+body.format-reels .phone-visual--compact .phone-frame {
+  padding: 8px 7px 10px;
+}
+
 body.format-reels .phone-screen {
-  min-height: 118px;
-  padding: 10px 8px;
+  min-height: 108px;
+  padding: 8px 7px;
+  gap: 6px;
 }
 
 body.format-reels .thumb-row--compact {
@@ -154,6 +201,8 @@ body.format-reels .thumb-row--compact {
 
 body.format-reels .thumb-row--compact .thumb {
   width: 30%;
+  flex: 0 0 30%;
+  min-height: 28px;
 }
 
 body.format-reels .thumb--photo {
@@ -163,52 +212,52 @@ body.format-reels .thumb--photo {
 }
 
 body.format-reels .phone-alert {
-  font-size: 9px;
+  font-size: 8px;
+  line-height: 1.25;
+}
+
+body.format-reels .storage-bar {
+  height: 7px;
+  margin-top: 4px;
 }
 
 body.format-reels .pillars {
   grid-template-columns: 1fr 1fr;
-  gap: 8px;
-  margin-top: 0.25rem;
+  gap: 7px;
+  margin-top: 0.15rem;
   width: 100%;
 }
 
 body.format-reels .pillar {
-  padding: 0.55em 0.4em;
-  background: rgba(255, 255, 255, 0.05);
+  padding: 0.45em 0.35em;
+  background: rgba(255, 255, 255, 0.06);
 }
 
 body.format-reels .pillar-icon {
   display: block;
-  font-size: clamp(18px, 5vw, 22px);
-  margin-bottom: 0.2em;
-}
-
-body.format-reels .pillar-photo {
-  display: none;
+  font-size: clamp(16px, 4.5vw, 20px);
+  margin-bottom: 0.15em;
+  line-height: 1;
 }
 
 body.format-reels .pillar h3 {
-  font-size: clamp(11px, 3.2vw, 13px);
+  font-size: clamp(10px, 2.9vw, 12px);
 }
 
 body.format-reels .pillar p {
-  font-size: clamp(9px, 2.6vw, 11px);
-}
-
-body.format-reels #scene-solution .title-lg {
-  margin-bottom: 0.15rem;
+  font-size: clamp(8px, 2.4vw, 10px);
+  line-height: 1.25;
 }
 
 body.format-reels .cta-wa {
-  font-size: clamp(14px, 4vw, 17px);
-  padding: 0.65em 1.15em;
-  margin-top: 0.85em;
+  font-size: clamp(13px, 3.8vw, 16px);
+  padding: 0.6em 1.1em;
+  margin-top: 0.65em;
 }
 
 body.format-reels .cta-phone {
-  font-size: clamp(11px, 3vw, 12px);
-  margin-top: 0.5em;
+  font-size: clamp(10px, 2.8vw, 11px);
+  margin-top: 0.45em;
 }
 
 body.format-reels .hint {
@@ -230,20 +279,26 @@ body.format-reels .progress-rail {
   z-index: 50;
 }
 
-body.format-reels .photo-fan,
-body.format-reels .photo-grid,
-body.format-reels .photo-single,
-body.format-reels .photo-strip {
-  display: none !important;
+body.format-reels .vignette {
+  box-shadow: inset 0 0 70px rgba(0, 0, 0, 0.45);
 }
 
-/* Cenas só texto: centralizar verticalmente */
-body.format-reels #scene-help .scene-center,
-body.format-reels #scene-cta .scene-center {
-  justify-content: center;
+body.format-reels .particles {
+  opacity: 0.35;
+}
+
+body.format-reels img:not(.brand-lockup img) {
+  display: none !important;
+  max-width: none !important;
+  width: 0 !important;
+  height: 0 !important;
 }
 
 @media (min-width: 720px) and (orientation: landscape) {
+  body.format-reels {
+    touch-action: auto;
+  }
+
   body.format-reels .viewer {
     display: grid;
     place-items: center;
