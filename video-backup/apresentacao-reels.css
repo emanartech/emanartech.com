@@ -108,13 +108,13 @@ body.format-reels .title-lg {
 }
 
 body.format-reels .title-lg--stack {
-  font-size: clamp(20px, 6vw, 27px);
-  line-height: 1.12;
+  font-size: clamp(26px, 7.8vw, 34px);
+  line-height: 1.1;
   margin-bottom: 0;
 }
 
 body.format-reels .title-lg--line2 {
-  font-size: clamp(18px, 5.2vw, 24px);
+  font-size: clamp(22px, 6.5vw, 28px);
   line-height: 1.15;
   margin-top: 0;
   font-weight: 600;
@@ -175,22 +175,26 @@ body.format-reels .brand-lockup {
 }
 
 body.format-reels .brand-lockup img {
-  width: clamp(38px, 10vw, 46px);
+  width: clamp(44px, 12vw, 52px);
+}
+
+body.format-reels .brand-lockup span {
+  font-size: clamp(20px, 5.8vw, 26px);
 }
 
 body.format-reels .eyebrow-motion {
-  font-size: clamp(9px, 2.6vw, 11px);
-  margin-bottom: 0.25em;
-  letter-spacing: 0.18em;
+  font-size: clamp(12px, 3.4vw, 14px);
+  margin-bottom: 0.35em;
+  letter-spacing: 0.14em;
 }
 
 body.format-reels .title-xl {
-  font-size: clamp(24px, 7vw, 34px);
+  font-size: clamp(28px, 8.2vw, 40px);
   line-height: 1.08;
 }
 
 body.format-reels .sub {
-  font-size: clamp(13px, 3.8vw, 15px);
+  font-size: clamp(16px, 4.6vw, 18px);
   line-height: 1.38;
   margin-top: 0.25em;
   max-width: 30ch;
@@ -217,19 +221,30 @@ body.format-reels .photo-chips--card {
   width: 100%;
 }
 
-body.format-reels .photo-chips--card .photo-chip {
-  flex: 1 1 0;
-  width: auto;
-  min-width: 0;
-  height: auto;
-  aspect-ratio: 1;
-  max-height: 100px;
+body.format-reels .storage-hero {
+  margin: 0;
+  font-size: clamp(22px, 6.8vw, 28px);
+  font-weight: 700;
+  line-height: 1.2;
+  color: var(--white);
+}
+
+body.format-reels .storage-hero__gb {
+  color: #7eb8ff;
+  font-size: clamp(26px, 8vw, 34px);
+  letter-spacing: -0.02em;
+}
+
+body.format-reels .storage-hero--full {
+  font-size: clamp(18px, 5.5vw, 22px);
+  color: #ff6b7a;
+  margin-top: 6px;
 }
 
 body.format-reels .storage-alert {
   margin: 0;
   padding: 0;
-  font-size: clamp(16px, 4.8vw, 19px);
+  font-size: clamp(17px, 5.2vw, 21px);
   font-weight: 700;
   line-height: 1.35;
   text-align: center;
@@ -238,13 +253,9 @@ body.format-reels .storage-alert {
 }
 
 body.format-reels .storage-alert--google {
-  color: #ff6b7a;
-  margin-top: 14px;
-}
-
-body.format-reels .storage-alert--icloud {
-  color: #ffb86c;
-  margin-top: 6px;
+  color: rgba(248, 251, 255, 0.9);
+  margin-top: 12px;
+  font-weight: 600;
 }
 
 body.format-reels .storage-bar--card {
@@ -281,22 +292,22 @@ body.format-reels .pillar-icon {
 }
 
 body.format-reels .pillar h3 {
-  font-size: clamp(10px, 2.9vw, 12px);
+  font-size: clamp(12px, 3.6vw, 14px);
 }
 
 body.format-reels .pillar p {
-  font-size: clamp(8px, 2.4vw, 10px);
+  font-size: clamp(11px, 3.1vw, 13px);
   line-height: 1.25;
 }
 
 body.format-reels .cta-wa {
-  font-size: clamp(13px, 3.8vw, 16px);
+  font-size: clamp(16px, 4.8vw, 19px);
   padding: 0.6em 1.1em;
   margin-top: 0.65em;
 }
 
 body.format-reels .cta-phone {
-  font-size: clamp(10px, 2.8vw, 11px);
+  font-size: clamp(13px, 3.6vw, 15px);
   margin-top: 0.45em;
 }
 
