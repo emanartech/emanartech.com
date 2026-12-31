@@ -334,6 +334,10 @@ body.format-reels img:not(.brand-lockup img) {
   height: 0 !important;
 }
 
+body.format-reels #scene-cta .brand-lockup {
+  margin-bottom: 0.35rem;
+}
+
 @media (min-width: 720px) and (orientation: landscape) {
   body.format-reels {
     touch-action: auto;

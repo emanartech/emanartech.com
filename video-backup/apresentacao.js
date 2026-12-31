@@ -1,10 +1,11 @@
 (function () {
+  /* Narrativa Reels: problema → argumentos → como resolvo + CTA */
   var SCENES = [
+    { id: "scene-problem", duration: 5500 },
     { id: "scene-intro", duration: 4500 },
     { id: "scene-memories", duration: 5000 },
-    { id: "scene-problem", duration: 5500 },
-    { id: "scene-solution", duration: 5500 },
     { id: "scene-help", duration: 4500 },
+    { id: "scene-solution", duration: 5500 },
     { id: "scene-cta", duration: 6000 },
   ];
 
