@@ -210,6 +210,30 @@ body.format-reels .photo-carousel__slide.is-current {
   animation: reels-kenburns 5.5s ease-out forwards;
 }
 
+body.format-reels .photo-carousel__caption {
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  z-index: 4;
+  margin: 0;
+  padding: 2.25rem 0.85rem 0.9rem;
+  font-size: clamp(19px, 5.5vw, 23px);
+  font-weight: 700;
+  line-height: 1.25;
+  text-align: center;
+  color: var(--white);
+  background: linear-gradient(to top, rgba(4, 12, 24, 0.92) 0%, rgba(4, 12, 24, 0.55) 55%, transparent 100%);
+  opacity: 0;
+  transform: translateY(6px);
+  transition: opacity 0.35s ease, transform 0.35s ease;
+}
+
+body.format-reels .photo-carousel__caption.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
 @keyframes reels-kenburns {
   from {
     transform: scale(1);
