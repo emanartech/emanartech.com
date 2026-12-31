@@ -219,34 +219,18 @@ body.format-reels .photo-carousel__slide.is-current {
   }
 }
 
-body.format-reels .photo-carousel__dots {
-  position: absolute;
-  bottom: 12px;
-  left: 0;
-  right: 0;
-  display: flex;
-  justify-content: center;
-  gap: 8px;
-  z-index: 3;
+body.format-reels .cta-keyword {
+  margin: 0.25rem 0 0.35rem;
+  font-size: clamp(36px, 11vw, 48px);
+  font-weight: 800;
+  letter-spacing: 0.12em;
+  color: var(--cyan);
+  text-transform: uppercase;
+  line-height: 1.1;
 }
 
-body.format-reels .photo-carousel__dot {
-  width: 10px;
-  height: 10px;
-  border-radius: 50%;
-  border: 2px solid rgba(255, 255, 255, 0.85);
-  background: transparent;
-  padding: 0;
-  cursor: pointer;
-  opacity: 0.55;
-  transition: transform 0.25s, opacity 0.25s, background 0.25s;
-}
-
-body.format-reels .photo-carousel__dot.is-on {
-  opacity: 1;
-  background: var(--cyan);
-  border-color: var(--cyan);
-  transform: scale(1.15);
+body.format-reels #scene-cta .sub--lead {
+  max-width: 26ch;
 }
 
 body.format-reels .storage-card {

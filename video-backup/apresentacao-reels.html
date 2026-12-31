@@ -14,7 +14,7 @@
   <link rel="stylesheet" href="./apresentacao-reels.css?v=9">
 </head>
 <body class="format-reels">
-  <p class="hint">No celular ocupa a tela toda · <code>?autoplay=1&amp;clean=1</code> para gravar</p>
+  <p class="hint">No celular ocupa a tela toda · <code>?autoplay=1&amp;clean=1</code> — contagem 5, 4, 3… antes de iniciar</p>
 
   <div class="viewer">
     <div class="stage-wrap" id="stage-wrap">
@@ -40,7 +40,6 @@
                   <div class="photo-carousel__slide" style="background-image:url('./assets/memories/amigos.jpg')"></div>
                   <div class="photo-carousel__slide" style="background-image:url('./assets/memories/album.jpg')"></div>
                 </div>
-                <div class="photo-carousel__dots"></div>
               </div>
             </div>
           </div>
@@ -137,6 +136,11 @@
         <div class="progress-rail"><div class="progress-fill" id="progress"></div></div>
       </div>
     </div>
+  </div>
+
+  <div class="countdown-overlay" id="countdown" hidden>
+    <p class="countdown-overlay__label">Gravando em</p>
+    <span class="countdown-overlay__num" id="countdown-num">5</span>
   </div>
 
   <div class="controls">
