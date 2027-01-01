@@ -54,9 +54,9 @@ body.format-reels .vignette {
 
 body.format-reels .scene {
   padding:
-    max(11%, env(safe-area-inset-top, 0px) + 36px)
-    5%
-    max(18%, env(safe-area-inset-bottom, 0px) + 80px);
+    max(8%, env(safe-area-inset-top, 0px) + 20px)
+    4%
+    max(14%, env(safe-area-inset-bottom, 0px) + 56px);
   justify-content: center;
   align-items: stretch;
   text-align: center;
@@ -96,7 +96,7 @@ body.format-reels .copy {
 body.format-reels .kicker {
   margin: 0 0 0.4rem;
   font-family: Inter, system-ui, sans-serif;
-  font-size: clamp(22px, 6vw, 24px);
+  font-size: clamp(26px, 7vw, 28px);
   font-weight: 700;
   letter-spacing: 0.01em;
   color: #0bb782;
@@ -104,9 +104,9 @@ body.format-reels .kicker {
 
 body.format-reels .title {
   margin: 0;
-  max-width: 18ch;
+  max-width: 100%;
   font-family: Poppins, Inter, sans-serif;
-  font-size: clamp(42px, 11.5vw, 52px);
+  font-size: clamp(52px, 14vw, 60px);
   font-weight: 700;
   line-height: 1.08;
   letter-spacing: -0.02em;
@@ -115,14 +115,14 @@ body.format-reels .title {
 
 body.format-reels .title--sub {
   margin-top: 0.2rem;
-  font-size: clamp(36px, 10vw, 44px);
+  font-size: clamp(44px, 12vw, 52px);
 }
 
 body.format-reels .lead {
   margin: 0.45rem 0 0;
-  max-width: 16ch;
+  max-width: 18ch;
   font-family: Inter, system-ui, sans-serif;
-  font-size: clamp(26px, 7.2vw, 30px);
+  font-size: clamp(32px, 8.6vw, 36px);
   font-weight: 600;
   line-height: 1.35;
   color: #f4efe6;
@@ -145,14 +145,14 @@ body.format-reels .meter__top {
 
 body.format-reels .meter__gb {
   font-family: Poppins, sans-serif;
-  font-size: clamp(52px, 14vw, 64px);
+  font-size: clamp(60px, 16vw, 72px);
   font-weight: 700;
   line-height: 1;
   color: #f4efe6;
 }
 
 body.format-reels .meter__state {
-  font-size: clamp(28px, 7.6vw, 32px);
+  font-size: clamp(32px, 8.6vw, 36px);
   font-weight: 700;
   color: #e07a6a;
 }
@@ -179,7 +179,7 @@ body.format-reels #scene-problem.is-active .meter__fill {
 
 body.format-reels .meter__note {
   margin: 0.85rem 0 0;
-  font-size: clamp(24px, 6.6vw, 28px);
+  font-size: clamp(28px, 7.6vw, 32px);
   font-weight: 700;
   line-height: 1.3;
   color: #f4efe6;
@@ -229,7 +229,7 @@ body.format-reels .photo-carousel__caption {
   flex: 0 0 auto;
   margin: 0;
   font-family: Inter, system-ui, sans-serif;
-  font-size: clamp(24px, 6.6vw, 28px);
+  font-size: clamp(28px, 7.6vw, 32px);
   font-weight: 700;
   line-height: 1.3;
   color: #f4efe6;
@@ -257,9 +257,9 @@ body.format-reels .steps li {
   align-items: flex-start;
   gap: 0.75rem;
   font-family: Inter, system-ui, sans-serif;
-  font-size: clamp(24px, 6.6vw, 28px);
+  font-size: clamp(28px, 7.6vw, 32px);
   font-weight: 700;
-  line-height: 1.3;
+  line-height: 1.25;
   color: #f4efe6;
   opacity: 0;
   transform: translateY(8px);
@@ -282,8 +282,8 @@ body.format-reels #scene-solution.is-active .steps li:nth-child(4) { animation-d
 }
 
 body.format-reels .steps span {
-  flex: 0 0 1.7rem;
-  font-size: clamp(24px, 6.6vw, 28px);
+  flex: 0 0 1.9rem;
+  font-size: clamp(28px, 7.6vw, 32px);
   font-family: Poppins, sans-serif;
   font-weight: 700;
   color: #0bb782;
@@ -305,7 +305,7 @@ body.format-reels .brand-lockup img {
 
 body.format-reels .brand-lockup span {
   font-family: Poppins, sans-serif;
-  font-size: clamp(28px, 7.6vw, 32px);
+  font-size: clamp(32px, 8.6vw, 36px);
   font-weight: 700;
   color: #f4efe6;
 }
@@ -313,7 +313,7 @@ body.format-reels .brand-lockup span {
 body.format-reels .keyword {
   margin: 0.15rem 0 0;
   font-family: Poppins, sans-serif;
-  font-size: clamp(48px, 13vw, 58px);
+  font-size: clamp(56px, 15vw, 66px);
   font-weight: 700;
   line-height: 1.05;
   color: #0bb782;
